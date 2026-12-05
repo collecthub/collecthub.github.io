@@ -78,6 +78,7 @@
     {
       "id": "mizara",
       "type": "web",
+      "free": true,
       "name": {
         "ar": "ميزارا",
         "en": "MIZARA"
@@ -86,8 +87,8 @@
         "ar": "تسعير الحلويات والمعجنات: التكلفة والسعر والربح لكل منتج.",
         "en": "Pricing for dessert makers: cost, price and profit for every item."
       },
-      "url": "https://collecthub.github.io/mizara/",
-      "icon": "https://collecthub.github.io/mizara/icon-192.png"
+      "url": "https://mizara.collect-hub-all.workers.dev/",
+      "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
       "id": "rasma",
