@@ -1,6 +1,21 @@
 {
   "products": [
     {
+      "id": "mizara",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "ميزارا",
+        "en": "MIZARA"
+      },
+      "desc": {
+        "ar": "تسعير الحلويات والمعجنات: التكلفة والسعر والربح لكل منتج.",
+        "en": "Pricing for dessert makers: cost, price and profit for every item."
+      },
+      "url": "https://mizara.collect-hub-all.workers.dev/",
+      "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
       "id": "tempo",
       "type": "web",
       "name": {
@@ -74,21 +89,6 @@
       },
       "url": "https://shara.collect-hub-all.workers.dev/",
       "icon": "https://shara.collect-hub-all.workers.dev/icon-192.png"
-    },
-    {
-      "id": "mizara",
-      "type": "web",
-      "free": true,
-      "name": {
-        "ar": "ميزارا",
-        "en": "MIZARA"
-      },
-      "desc": {
-        "ar": "تسعير الحلويات والمعجنات: التكلفة والسعر والربح لكل منتج.",
-        "en": "Pricing for dessert makers: cost, price and profit for every item."
-      },
-      "url": "https://mizara.collect-hub-all.workers.dev/",
-      "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
       "id": "rasma",
