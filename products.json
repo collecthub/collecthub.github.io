@@ -46,6 +46,21 @@
       "icon": "https://shara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
+      "id": "jadwal",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "جدول",
+        "en": "JADWAL"
+      },
+      "desc": {
+        "ar": "عدّاد امتحانات مجاني: صوّر جدولك، وتابع المذاكرة، وشاركه مع زملائك أو ولي الأمر.",
+        "en": "A free exam countdown: snap your timetable, track your study progress, and share with classmates or parents."
+      },
+      "url": "https://collecthub.github.io/jadwal/",
+      "icon": "https://collecthub.github.io/jadwal/icons/icon-192.png"
+    },
+    {
       "id": "tempo",
       "type": "web",
       "name": {
