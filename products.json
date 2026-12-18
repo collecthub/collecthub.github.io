@@ -16,6 +16,36 @@
       "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
+      "id": "baqi",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "بَاقِي",
+        "en": "BAQI"
+      },
+      "desc": {
+        "ar": "احمِ ما تبقّى من دخلك بعد حجز التزاماتك وأقساطك ومدخراتك محلياً دون اتصال.",
+        "en": "Protect what remains of your income after reserving bills, debts, and savings offline."
+      },
+      "url": "https://baqi.collect-hub-all.workers.dev/",
+      "icon": "https://baqi.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "shara",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "شَارَة",
+        "en": "SHARA"
+      },
+      "desc": {
+        "ar": "اصنع رمز QR ثابتًا لرابطك أو شبكتك أو بطاقتك، وتأكد أنه يُقرأ قبل الطباعة.",
+        "en": "Make a static QR code for your link, Wi-Fi or contact card, and confirm it scans before you print."
+      },
+      "url": "https://shara.collect-hub-all.workers.dev/",
+      "icon": "https://shara.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
       "id": "tempo",
       "type": "web",
       "name": {
@@ -61,63 +91,19 @@
       "free": true
     },
     {
-      "id": "baqi",
+      "id": "maraya",
       "type": "web",
       "free": true,
       "name": {
-        "ar": "بَاقِي",
-        "en": "BAQI"
+        "ar": "مرايا",
+        "en": "MARAYA"
       },
       "desc": {
-        "ar": "احمِ ما تبقّى من دخلك بعد حجز التزاماتك وأقساطك ومدخراتك محلياً دون اتصال.",
-        "en": "Protect what remains of your income after reserving bills, debts, and savings offline."
+        "ar": "لوحة رسم متماثلة مجانية: ارسم خطًا واحدًا لتحصل على زخرفة، ثم نزّلها صورة.",
+        "en": "A free symmetric drawing board: draw one line to get a pattern, then download it as an image."
       },
-      "url": "https://baqi.collect-hub-all.workers.dev/",
-      "icon": "https://baqi.collect-hub-all.workers.dev/icon-192.png"
-    },
-    {
-      "id": "shara",
-      "type": "web",
-      "free": true,
-      "name": {
-        "ar": "شَارَة",
-        "en": "SHARA"
-      },
-      "desc": {
-        "ar": "اصنع رمز QR ثابتًا لرابطك أو شبكتك أو بطاقتك، وتأكد أنه يُقرأ قبل الطباعة.",
-        "en": "Make a static QR code for your link, Wi-Fi or contact card, and confirm it scans before you print."
-      },
-      "url": "https://shara.collect-hub-all.workers.dev/",
-      "icon": "https://shara.collect-hub-all.workers.dev/icon-192.png"
-    },
-    {
-      "id": "rasma",
-      "type": "web",
-      "name": {
-        "ar": "رسمة",
-        "en": "RASMA"
-      },
-      "desc": {
-        "ar": "تسعير المستقلين: سعر الساعة وثلاث باقات وعرض سعر جاهز.",
-        "en": "Pricing for freelancers: hourly rate, three packages and a ready quote."
-      },
-      "url": "https://collecthub.github.io/rasma/",
-      "icon": "https://collecthub.github.io/rasma/icon-192.png"
-    },
-    {
-      "id": "splitflow",
-      "type": "web",
-      "name": {
-        "ar": "سبليت فلو",
-        "en": "SPLITFLOW"
-      },
-      "desc": {
-        "ar": "تنظيم التدفق النقدي للمستقلين: وزّع دخلك تلقائيًا بين التشغيل والادخار والضرائب والراتب، مع تقارير مالية.",
-        "en": "Cash flow management for freelancers: automatically split income into operating costs, savings, taxes and salary, with financial reports."
-      },
-      "url": "https://splitflow.collect-hub-all.workers.dev/",
-      "icon": "https://splitflow.collect-hub-all.workers.dev/icon-192.png",
-      "free": false
+      "url": "https://collecthub.github.io/maraya/",
+      "icon": "https://collecthub.github.io/maraya/icon-192.png"
     }
   ]
 }
