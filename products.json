@@ -57,8 +57,8 @@
         "ar": "عدّاد امتحانات مجاني: صوّر جدولك، وتابع المذاكرة، وشاركه مع زملائك أو ولي الأمر.",
         "en": "A free exam countdown: snap your timetable, track your study progress, and share with classmates or parents."
       },
-      "url": "https://collecthub.github.io/jadwal/",
-      "icon": "https://collecthub.github.io/jadwal/icons/icon-192.png"
+      "url": "https://jadwal.collect-hub-all.workers.dev/",
+      "icon": "https://jadwal.collect-hub-all.workers.dev/icons/icon-192.png"
     },
     {
       "id": "tempo",
