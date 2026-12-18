@@ -102,8 +102,8 @@
         "ar": "لوحة رسم متماثلة مجانية: ارسم خطًا واحدًا لتحصل على زخرفة، ثم نزّلها صورة.",
         "en": "A free symmetric drawing board: draw one line to get a pattern, then download it as an image."
       },
-      "url": "https://collecthub.github.io/maraya/",
-      "icon": "https://collecthub.github.io/maraya/icon-192.png"
+      "url": "https://maraya.collect-hub-all.workers.dev/",
+      "icon": "https://maraya.collect-hub-all.workers.dev/icon-192.png"
     }
   ]
 }
