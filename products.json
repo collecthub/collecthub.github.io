@@ -16,6 +16,21 @@
       "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
+      "id": "rasma",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "رسمة",
+        "en": "RASMA"
+      },
+      "desc": {
+        "ar": "أداة تسعير مجانية للمستقلين: سعر الساعة، وثلاث باقات، وعرض سعر جاهز.",
+        "en": "A free pricing tool for freelancers: hourly rate, three packages and a ready quote."
+      },
+      "url": "https://rasma.collect-hub-all.workers.dev/",
+      "icon": "https://rasma.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
       "id": "baqi",
       "type": "web",
       "free": true,
