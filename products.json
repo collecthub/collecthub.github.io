@@ -179,6 +179,21 @@
       },
       "url": "https://hesapro.collect-hub-all.workers.dev/",
       "icon": "https://hesapro.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "decora",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "ديكورا",
+        "en": "DECORA"
+      },
+      "desc": {
+        "ar": "مقايسات وتسعير التشطيبات بأسعار شركتك.",
+        "en": "Finishing estimates built from your company rates."
+      },
+      "url": "https://decora.collect-hub-all.workers.dev/",
+      "icon": "https://decora.collect-hub-all.workers.dev/icon-192.png"
     }
   ]
 }
