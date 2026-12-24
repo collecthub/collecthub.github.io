@@ -164,6 +164,21 @@
       },
       "url": "https://splitflow.collect-hub-all.workers.dev/",
       "icon": "https://splitflow.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "hesapro",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "حِصة برو",
+        "en": "HESAPRO"
+      },
+      "desc": {
+        "ar": "تابع باقات حصص طلابك، وأرسل ملخص الحصص لأولياء الأمور عبر واتساب. مجاني ويعمل دون اتصال.",
+        "en": "Track your students' session packages and send parents a WhatsApp summary. Free and works offline."
+      },
+      "url": "https://hesapro.collect-hub-all.workers.dev/",
+      "icon": "https://hesapro.collect-hub-all.workers.dev/icon-192.png"
     }
   ]
 }
