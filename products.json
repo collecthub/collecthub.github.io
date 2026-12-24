@@ -134,6 +134,21 @@
       },
       "url": "https://maraya.collect-hub-all.workers.dev/",
       "icon": "https://maraya.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "splitflow",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "سبليت فلو",
+        "en": "SPLITFLOW"
+      },
+      "desc": {
+        "ar": "وزّع كل دفعة دخل تلقائيًا بين التشغيل والادخار والضرائب وراتبك.",
+        "en": "Split every payment into operating costs, savings, tax and your own pay."
+      },
+      "url": "https://splitflow.collect-hub-all.workers.dev/",
+      "icon": "https://splitflow.collect-hub-all.workers.dev/icon-192.png"
     }
   ]
 }
