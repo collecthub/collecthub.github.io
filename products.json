@@ -16,21 +16,6 @@
       "icon": "https://mizara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
-      "id": "herfa",
-      "type": "web",
-      "free": true,
-      "name": {
-        "ar": "حِرفة",
-        "en": "HERFA"
-      },
-      "desc": {
-        "ar": "حاسبة مجانية لتسعير المنتجات اليدوية: احسب تكلفتك، وسعّر بثقة.",
-        "en": "A free pricing calculator for handmade products: know your cost, price with confidence."
-      },
-      "url": "https://herfa.collect-hub-all.workers.dev/",
-      "icon": "https://herfa.collect-hub-all.workers.dev/icon-192.png"
-    },
-    {
       "id": "rasma",
       "type": "web",
       "free": true,
