@@ -46,21 +46,6 @@
       "icon": "https://rasma.collect-hub-all.workers.dev/icon-192.png"
     },
     {
-      "id": "baqi",
-      "type": "web",
-      "free": true,
-      "name": {
-        "ar": "بَاقِي",
-        "en": "BAQI"
-      },
-      "desc": {
-        "ar": "احمِ ما تبقّى من دخلك بعد حجز التزاماتك وأقساطك ومدخراتك محلياً دون اتصال.",
-        "en": "Protect what remains of your income after reserving bills, debts, and savings offline."
-      },
-      "url": "https://baqi.collect-hub-all.workers.dev/",
-      "icon": "https://baqi.collect-hub-all.workers.dev/icon-192.png"
-    },
-    {
       "id": "shara",
       "type": "web",
       "free": true,
@@ -76,79 +61,19 @@
       "icon": "https://shara.collect-hub-all.workers.dev/icon-192.png"
     },
     {
-      "id": "jadwal",
+      "id": "baqi",
       "type": "web",
       "free": true,
       "name": {
-        "ar": "جدول",
-        "en": "JADWAL"
+        "ar": "بَاقِي",
+        "en": "BAQI"
       },
       "desc": {
-        "ar": "عدّاد امتحانات مجاني: صوّر جدولك، وتابع المذاكرة، وشاركه مع زملائك أو ولي الأمر.",
-        "en": "A free exam countdown: snap your timetable, track your study progress, and share with classmates or parents."
+        "ar": "احمِ ما تبقّى من دخلك بعد حجز التزاماتك وأقساطك ومدخراتك محلياً دون اتصال.",
+        "en": "Protect what remains of your income after reserving bills, debts, and savings offline."
       },
-      "url": "https://jadwal.collect-hub-all.workers.dev/",
-      "icon": "https://jadwal.collect-hub-all.workers.dev/icons/icon-192.png"
-    },
-    {
-      "id": "tempo",
-      "type": "web",
-      "name": {
-        "ar": "تمبو",
-        "en": "TEMPO"
-      },
-      "desc": {
-        "ar": "مؤقت تمارين مجاني بفترات العمل والراحة، مع ساعة إيقاف.",
-        "en": "A free interval workout timer with a stopwatch."
-      },
-      "url": "https://tempo.collect-hub-all.workers.dev/",
-      "icon": "https://tempo.collect-hub-all.workers.dev/icon-192.png",
-      "free": true
-    },
-    {
-      "id": "jalsa",
-      "type": "web",
-      "name": {
-        "ar": "جلسة",
-        "en": "JALSA"
-      },
-      "desc": {
-        "ar": "مؤقت تركيز مجاني يساعدك على إنجاز مهامك.",
-        "en": "A free focus timer to help you get your tasks done."
-      },
-      "url": "https://jalsa.collect-hub-all.workers.dev/",
-      "icon": "https://jalsa.collect-hub-all.workers.dev/assets/images/app-icon-192.png",
-      "free": true
-    },
-    {
-      "id": "step",
-      "type": "web",
-      "name": {
-        "ar": "خطوة",
-        "en": "STEP"
-      },
-      "desc": {
-        "ar": "مساحة مجانية لتنظيم الدراسة والمهام والامتحانات والتركيز.",
-        "en": "A free space to organize your study, tasks, exams and focus."
-      },
-      "url": "https://step.collect-hub-all.workers.dev/",
-      "icon": "https://step.collect-hub-all.workers.dev/icon-192.png",
-      "free": true
-    },
-    {
-      "id": "maraya",
-      "type": "web",
-      "free": true,
-      "name": {
-        "ar": "مرايا",
-        "en": "MARAYA"
-      },
-      "desc": {
-        "ar": "لوحة رسم متماثلة مجانية: ارسم خطًا واحدًا لتحصل على زخرفة، ثم نزّلها صورة.",
-        "en": "A free symmetric drawing board: draw one line to get a pattern, then download it as an image."
-      },
-      "url": "https://maraya.collect-hub-all.workers.dev/",
-      "icon": "https://maraya.collect-hub-all.workers.dev/icon-192.png"
+      "url": "https://baqi.collect-hub-all.workers.dev/",
+      "icon": "https://baqi.collect-hub-all.workers.dev/icon-192.png"
     },
     {
       "id": "splitflow",
@@ -181,6 +106,51 @@
       "icon": "https://hesapro.collect-hub-all.workers.dev/icon-192.png"
     },
     {
+      "id": "step",
+      "type": "web",
+      "name": {
+        "ar": "خطوة",
+        "en": "STEP"
+      },
+      "desc": {
+        "ar": "مساحة مجانية لتنظيم الدراسة والمهام والامتحانات والتركيز.",
+        "en": "A free space to organize your study, tasks, exams and focus."
+      },
+      "url": "https://step.collect-hub-all.workers.dev/",
+      "icon": "https://step.collect-hub-all.workers.dev/icon-192.png",
+      "free": true
+    },
+    {
+      "id": "rased",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "راصِد",
+        "en": "RASED"
+      },
+      "desc": {
+        "ar": "تابع مخزونك ومبيعاتك، واعرف صافي ربح كل بيع.",
+        "en": "Track stock and sales, and see the net profit of every sale."
+      },
+      "url": "https://rased.collect-hub-all.workers.dev/",
+      "icon": "https://rased.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "tempo",
+      "type": "web",
+      "name": {
+        "ar": "تمبو",
+        "en": "TEMPO"
+      },
+      "desc": {
+        "ar": "مؤقت تمارين مجاني بفترات العمل والراحة، مع ساعة إيقاف.",
+        "en": "A free interval workout timer with a stopwatch."
+      },
+      "url": "https://tempo.collect-hub-all.workers.dev/",
+      "icon": "https://tempo.collect-hub-all.workers.dev/icon-192.png",
+      "free": true
+    },
+    {
       "id": "decora",
       "type": "web",
       "free": true,
@@ -194,6 +164,51 @@
       },
       "url": "https://decora.collect-hub-all.workers.dev/",
       "icon": "https://decora.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "maraya",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "مرايا",
+        "en": "MARAYA"
+      },
+      "desc": {
+        "ar": "لوحة رسم متماثلة مجانية: ارسم خطًا واحدًا لتحصل على زخرفة، ثم نزّلها صورة.",
+        "en": "A free symmetric drawing board: draw one line to get a pattern, then download it as an image."
+      },
+      "url": "https://maraya.collect-hub-all.workers.dev/",
+      "icon": "https://maraya.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "jadwal",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "جدول",
+        "en": "JADWAL"
+      },
+      "desc": {
+        "ar": "عدّاد امتحانات مجاني: صوّر جدولك، وتابع المذاكرة، وشاركه مع زملائك أو ولي الأمر.",
+        "en": "A free exam countdown: snap your timetable, track your study progress, and share with classmates or parents."
+      },
+      "url": "https://jadwal.collect-hub-all.workers.dev/",
+      "icon": "https://jadwal.collect-hub-all.workers.dev/icons/icon-192.png"
+    },
+    {
+      "id": "jalsa",
+      "type": "web",
+      "name": {
+        "ar": "جلسة",
+        "en": "JALSA"
+      },
+      "desc": {
+        "ar": "مؤقت تركيز مجاني يساعدك على إنجاز مهامك.",
+        "en": "A free focus timer to help you get your tasks done."
+      },
+      "url": "https://jalsa.collect-hub-all.workers.dev/",
+      "icon": "https://jalsa.collect-hub-all.workers.dev/assets/images/app-icon-192.png",
+      "free": true
     },
     {
       "id": "pulso",
