@@ -194,6 +194,21 @@
       },
       "url": "https://decora.collect-hub-all.workers.dev/",
       "icon": "https://decora.collect-hub-all.workers.dev/icon-192.png"
+    },
+    {
+      "id": "pulso",
+      "type": "web",
+      "free": true,
+      "name": {
+        "ar": "نبض",
+        "en": "PULSO"
+      },
+      "desc": {
+        "ar": "احسب صافي الربح والعائد لكل حملة مؤثر من مبيعاتك وتكاليفك.",
+        "en": "See the net profit and ROI of every influencer campaign from your sales and costs."
+      },
+      "url": "https://pulso.collect-hub-all.workers.dev/",
+      "icon": "https://pulso.collect-hub-all.workers.dev/icon-192.png"
     }
   ]
 }
